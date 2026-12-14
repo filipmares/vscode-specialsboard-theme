@@ -19,7 +19,7 @@
 		"package": "npm run check && npm run accessibility && npm test && vsce package --skip-license"
 	},
 	"devDependencies": {
-		"@vscode/vsce": "3.9.2",
+		"@vscode/vsce": "4.1.1",
 		"ajv": "8.20.0",
 		"shiki": "4.4.3"
 	},
